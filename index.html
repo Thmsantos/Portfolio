@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thiago Messias • Engenharia de Software, Infraestrutura & DevSecOps</title>
-  <meta name="description" content="Desenvolvedor Full-Stack & Back-end com experiência em APIs, automação de pipelines, containers, Linux e Cibersegurança (MBA USP).">
-  
+  <title>Thiago Messias • Software Engineer (Back-end, Infra & DevSecOps)</title>
+  <meta name="description" content="Engenheiro de Software no InCor (HCFMUSP) e pós-graduando em Cibersegurança pela USP. Especialista em sistemas distribuídos, pipelines de dados, Docker, Linux e AppSec.">
+
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Thiago Messias • Desenvolvedor & Infraestrutura">
-  <meta property="og:description" content="Back-end, APIs, automação, containers e foco em segurança de aplicações e infraestrutura.">
+  <meta property="og:title" content="Thiago Messias • Software Engineer | Back-end, Infra & DevSecOps">
+  <meta property="og:description" content="Arquitetura de APIs, mensageria assíncrona, bancos de alta volumetria, redes internas e AppSec.">
   <meta property="og:image" content="assets/profile.png">
 
   <link rel="stylesheet" href="style/style.css">
@@ -19,25 +19,56 @@
 <body>
   <div class="page">
 
+    <nav class="topbar" aria-label="Navegação principal">
+      <div class="topbar-inner">
+        <a href="#" class="brand">thiago.messias<span>()</span></a>
+        <div class="nav-links">
+          <a href="#stack">Stack</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#formacao">Formação & Certificações</a>
+        </div>
+      </div>
+    </nav>
+
     <header class="header">
       <div class="header-content">
-        <img src="assets/profile.png" alt="Foto de perfil de Thiago Messias Santos" class="avatar">
+        <div class="avatar-wrapper">
+          <img src="assets/profile.png" alt="Foto de perfil de Thiago Messias Santos" class="avatar">
+          <span class="status-dot" title="Disponível para oportunidades"></span>
+        </div>
 
         <div class="info">
-          <span class="role-badge">Software Engineer • Back-end & DevSecOps</span>
-          <h1>Thiago Messias Santos</h1>
-
-          <div class="bio">
-            <p>
-              Desenvolvedor no <strong>InCor (HCFMUSP)</strong> focado na construção de sistemas críticos de pesquisa e gestão de dados, arquitetura de APIs, integração entre serviços e automação de pipelines.
-            </p>
-
-            <p class="highlight">
-              Pós-graduando em Cibersegurança pela USP, unindo desenvolvimento de software, infraestrutura Linux/Containers e práticas de segurança.
-            </p>
+          <div class="badge-row">
+            <span class="role-badge">Software Engineer • Back-end, Infra & DevSecOps</span>
+            <span class="location-badge">São Paulo, Brasil</span>
           </div>
 
-          <nav class="social-links" aria-label="Links de contato e currículo">
+          <h1>Thiago Messias Santos</h1>
+
+          <p class="lead">
+            Engenheiro de Software no <strong>InCor (HCFMUSP)</strong> construindo sistemas críticos de pesquisa clínica, pipelines assíncronos de alta volumetria e infraestrutura segura.
+          </p>
+
+          <p class="sub-lead">
+            Pós-graduando em <strong>Cibersegurança pela USP</strong>, unindo engenharia de software (Node.js/TypeScript, Python), arquitetura distribuída (RabbitMQ, Redis, MongoDB) e hardening de rede/containers.
+          </p>
+
+          <div class="metrics-strip">
+            <div class="metric">
+              <span class="metric-value">Milhões</span>
+              <span class="metric-label">de variantes genômicas indexadas</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">+5.000</span>
+              <span class="metric-label">pacientes migrados via RPA</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">200–300</span>
+              <span class="metric-label">hosts atendidos por DNS/Gateway</span>
+            </div>
+          </div>
+
+          <div class="social-links">
             <a href="https://github.com/Thmsantos" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               GitHub
             </a>
@@ -45,213 +76,218 @@
               LinkedIn
             </a>
             <a href="assets/Curriculo_Thiago_Messias.pdf" download class="btn btn-secondary">
-              Baixar CV (PDF)
+              Currículo (PDF)
             </a>
             <a href="mailto:SEU-EMAIL@dominio.com" class="btn btn-outline">
-              Contato
+              Entrar em contato
             </a>
-          </nav>
+          </div>
         </div>
       </div>
     </header>
 
     <main>
-      <section class="section" aria-labelledby="skills-title">
-        <h2 id="skills-title">Stack & Ferramentas</h2>
-        
-        <div class="skills">
+      <section id="stack" class="section" aria-labelledby="skills-title">
+        <div class="section-header">
+          <h2 id="skills-title">Stack & Arquitetura Técnica</h2>
+          <span class="section-tag">Core Technologies</span>
+        </div>
+
+        <div class="skills-visual">
           <img
             src="https://skillicons.dev/icons?i=ts,nodejs,python,react,postgresql,mongodb,redis,rabbitmq,docker,kubernetes,linux,nginx,aws,azure,git"
-            alt="Tecnologias: TypeScript, Node.js, Python, React, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Linux, Nginx, AWS, Azure, e Git"
+            alt="TypeScript, Node.js, Python, React, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Linux, Nginx, AWS, Azure e Git"
             loading="lazy"
           >
         </div>
 
         <div class="skills-grid">
-          <p><strong>Back-end & Mensageria:</strong> Node.js (TypeScript, Fastify), Python, Java (Spring), RabbitMQ, Webhooks</p>
-          <p><strong>Dados & Cache:</strong> MongoDB (milhões de registros), PostgreSQL, MySQL, Redis</p>
-          <p><strong>Infra, Redes & Sec:</strong> Linux, Docker, Nginx, Caddy, Pi-hole (DNS), CI/CD, AWS, Azure</p>
-          <p><strong>Automação & Front-end:</strong> Playwright, Puppeteer, Bash/Shell, React, Vite</p>
+          <div class="skill-card">
+            <h3>Back-end & Sistemas Distribuídos</h3>
+            <p>Node.js (TypeScript, Fastify), Python, Java (Spring), RabbitMQ, Webhooks, APIs REST</p>
+          </div>
+          <div class="skill-card">
+            <h3>Dados, Volumetria & Cache</h3>
+            <p>MongoDB (milhões de documentos), PostgreSQL, MySQL, Redis (TTL sincronizado a JWT)</p>
+          </div>
+          <div class="skill-card">
+            <h3>Infraestrutura, Redes & AppSec</h3>
+            <p>Linux, Docker (Multi-stage), Nginx, Caddy, Pi-hole (DNS), Shell Script, Hardening & OWASP</p>
+          </div>
+          <div class="skill-card">
+            <h3>Automação & Front-end</h3>
+            <p>Playwright, Puppeteer, Bash, React, Vite, TanStack Form, Zod</p>
+          </div>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="exp-title">
-        <h2 id="exp-title">Experiência & Engenharia de Soluções</h2>
-
-        <div class="accordion">
-
-          <div class="item">
-            <input type="checkbox" id="exp2" checked>
-            <label for="exp2" class="title">
-              <span><strong>InCor (HCFMUSP) — LGCM</strong> • Desenvolvedor Júnior</span>
-              <span class="period">Jan 2025 – Atual</span>
-            </label>
-
-            <div class="content">
-              <div class="exp-container">
-                <img src="assets/incor.png" alt="Logo InCor" class="exp-img">
-                <div class="exp-text">
-                  <ul>
-                    <li>
-                      <strong>Microsserviço Assíncrono de Enriquecimento Genômico:</strong> Desacoplei a coleta de dados externos (VCEP, DECIPHER, GeneCards) da API principal criando um worker em <strong>TypeScript + Playwright</strong> consumindo filas do <strong>RabbitMQ</strong> com rate-limiting controlado (1 gene/3 min) e revalidação semestral via <strong>Node-Cron</strong>, eliminando gargalos de CPU e preparando o sistema para escalabilidade horizontal.
-                    </li>
-                    <li>
-                      <strong>Migração Crítica de Banco em Alta Volumetria:</strong> Planejei e executei a transição estrutural de coleções com milhões de variantes e milhares de genes no <strong>MongoDB</strong> (via volumes Docker), validando a integridade dos dados por meio de testes cruzados entre reprocessamento de payloads reais e scripts de <em>migrations</em> reutilizáveis — 100% de consistência sem perda de dados.
-                    </li>
-                    <li>
-                      <strong>Automação RPA & Migração em Lote (+5.000 Pacientes):</strong> Desenvolvi um pipeline automatizado em <strong>Playwright + TypeScript</strong> com parser/sanitização de arquivos <code>.tsv</code> para ingestão e atualização de registros clínicos e arquivos de sequenciamento (WGS, WES, CNV, SNV), equipado com logs auditáveis e captura automática de screenshots por execução (3+ meses em produção com zero falhas).
-                    </li>
-                    <li>
-                      <strong>Infraestrutura de Rede Interna, DNS & Gateway:</strong> Arquitetei e implantei em produção (atendendo 200–300 dispositivos) um servidor DNS interno com <strong>Pi-hole + Nginx</strong> como proxy reverso, substituindo acessos expostos via <code>IP:porta</code> por domínios internos amigáveis, com upstreams otimizados, deploy automatizado via Shell Script e clientes configurados para macOS, Windows e Android.
-                    </li>
-                    <li>
-                      <strong>Arquitetura Front-end & PoC de Performance (TanStack Form + Zod):</strong> Diagnostiquei gargalos de renderização causados pelo uso excessivo de <code>useState</code>/<code>useRef</code> nos formulários clínicos da plataforma e desenvolvi uma PoC arquitetural utilizando <strong>TanStack Form + Zod</strong> com reatividade granular por subscrição, validação assíncrona com debounce e arrays dinâmicos tipados.
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="item">
-            <input type="checkbox" id="exp1" checked>
-            <label for="exp1" class="title">
-              <span><strong>InCor (HCFMUSP) — LGCM</strong> • Estagiário de Desenvolvimento</span>
-              <span class="period">Jul 2024 – Dez 2024</span>
-            </label>
-
-            <div class="content">
-              <div class="exp-container">
-                <img src="assets/incor.png" alt="Logo InCor" class="exp-img">
-                <div class="exp-text">
-                  <ul>
-                    <li>
-                      <strong>Plataforma de Análise de Variantes Genômicas:</strong> Otimizei consultas sobre milhões de documentos no <strong>MongoDB</strong> implementando camada de cache com <strong>Redis</strong> sincronizada ao tempo de expiração do token JWT, evitando o reprocessamento de filtros pesados.
-                    </li>
-                    <li>
-                      <strong>Arquitetura Multi-Serviço Docker:</strong> Estruturei o ambiente completo da aplicação escalável orquestrando <strong>React + TypeScript (Vite)</strong>, <strong>Node.js (Fastify)</strong>, <strong>MongoDB</strong>, <strong>Redis</strong>, mensageria com <strong>RabbitMQ</strong> e proxy reverso com <strong>Caddy</strong>.
-                    </li>
-                    <li>
-                      <strong>Sistema Interno de Nocautes Genéticos:</strong> Eliminei 100% dos erros 500 de contrato front-back com validação estrita de schemas via <strong>Joi</strong>, criei utilitários globais de normalização temporal/timezone para dados experimentais críticos e automatizei relatórios agendados via <strong>Puppeteer + Node-Cron + Nodemailer</strong> em build Docker multi-stage.
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="item">
-            <input type="checkbox" id="exp3" checked>
-            <label for="exp3" class="title">
-              <span><strong>Colégio Centro Morumbi</strong> • Desenvolvedor Full-Stack (Projeto Sob Demanda)</span>
-              <span class="period">Out 2025 – Mar 2026</span>
-            </label>
-
-            <div class="content">
-              <div class="exp-container">
-                <img src="assets/ccm.jpeg" alt="Logo Colégio Centro Morumbi" class="exp-img">
-                <div class="exp-text">
-                  <ul>
-                    <li>
-                      <strong>Automação Orientada a Eventos (Hardware → ERP Escolar):</strong> Desenvolvi do zero um servidor Node.js nativo para consumir <strong>Webhooks</strong> em tempo real disparados pelas catracas de acesso da escola.
-                    </li>
-                    <li>
-                      <strong>Integração & Notificações Transacionais:</strong> Cruzei os eventos de entrada com a API do sistema acadêmico para registrar horários automaticamente, eliminando o lançamento manual de faltas pelos professores e disparando alertas imediatos de presença/atraso aos responsáveis via <strong>SMTP/Nodemailer</strong>.
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
+      <section id="experiencia" class="section" aria-labelledby="exp-title">
+        <div class="section-header">
+          <h2 id="exp-title">Experiência & Engenharia de Soluções</h2>
+          <span class="section-tag">Track Record</span>
         </div>
 
-        <h3 class="subsection-title">Laboratórios Técnicos & Arquitetura</h3>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div>
-              <h4>Arquitetura de Formulários Reativos (TanStack Form + Zod)</h4>
-              <p>PoC criada para eliminar gargalos de re-renderização em formulários complexos, aplicando subscrições granulares (<code>&lt;form.Subscribe&gt;</code>), validação cruzada, debounce assíncrono e arrays dinâmicos 100% tipados em TypeScript.</p>
-            </div>
-            <div class="card-footer">
-              <span class="tags">React • TypeScript • TanStack Form • Zod</span>
-              <a href="https://github.com/Thmsantos/NOME-DO-REPO" target="_blank" rel="noopener noreferrer" class="card-link">Ver Código →</a>
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div class="exp-company">
+                  <img src="assets/incor.png" alt="Logo InCor" class="exp-img">
+                  <div>
+                    <h3>Desenvolvedor Júnior</h3>
+                    <p class="company-name">InCor (HCFMUSP) — Laboratório de Genética e Cardiologia Molecular (LGCM)</p>
+                  </div>
+                </div>
+                <span class="period-pill current">Jan 2025 – Atual</span>
+              </div>
+
+              <ul class="impact-list">
+                <li>
+                  <span class="impact-title">Microsserviço Assíncrono de Enriquecimento Genômico</span>
+                  Desacoplei o scraping externo (VCEP, DECIPHER, GeneCards) da API principal via worker em <strong>TypeScript + Playwright</strong> consumindo filas <strong>RabbitMQ</strong> com rate-limiting (1 gene/3 min) e revalidação semestral via <strong>Node-Cron</strong>, eliminando gargalos de CPU e viabilizando escala horizontal.
+                </li>
+                <li>
+                  <span class="impact-title">Migração Estrutural de Banco em Alta Volumetria</span>
+                  Conduzi a refatoração de esquemas com milhões de variantes e milhares de genes no <strong>MongoDB</strong> (volumes Docker), validando 100% da integridade por reconciliação cruzada entre replay de payloads reais e scripts de <em>migrations</em> reutilizáveis, sem perda de dados.
+                </li>
+                <li>
+                  <span class="impact-title">Pipeline RPA, Sanitização & Auditabilidade (+5.000 Pacientes)</span>
+                  Construí automação em <strong>Playwright + TypeScript</strong> com parser/sanitização de arquivos <code>.tsv</code> para ingestão e atualização de dados clínicos e sequenciamentos (WGS, WES, CNV, SNV), com trilha de auditoria (logs isolados e screenshots por execução) — 3+ meses em produção com zero falhas.
+                </li>
+                <li>
+                  <span class="impact-title">Infraestrutura DNS Interna, Gateway & Redução de Superfície</span>
+                  Implantei em produção (200–300 dispositivos) servidor DNS interno (<strong>Pi-hole</strong>) integrado a proxy reverso <strong>Nginx</strong>, eliminando exposição direta de <code>IP:porta</code> por domínios internos amigáveis, com upstreams otimizados, deploy via Shell Script e clientes automatizados para macOS, Windows e Android.
+                </li>
+                <li>
+                  <span class="impact-title">Otimização de Renderização Front-end (PoC TanStack Form + Zod)</span>
+                  Identifiquei gargalos de re-renderização causados pelo excesso de <code>useState</code>/<code>useRef</code> em formulários clínicos complexos e desenvolvi PoC arquitetural com <strong>TanStack Form + Zod</strong> (subscrições granulares, debounce assíncrono e arrays dinâmicos tipados).
+                </li>
+              </ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <div>
-              <h4>Laboratório de AppSec & Hardening</h4>
-              <p>Ambiente isolado para análise de vulnerabilidades web (OWASP Top 10), hardening de containers Docker/Linux, auditoria de redes e práticas ofensivas/defensivas aplicadas ao MBA da USP.</p>
-            </div>
-            <div class="card-footer">
-              <span class="tags">Kali Linux • AppSec • Networking • Hardening</span>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div class="exp-company">
+                  <img src="assets/incor.png" alt="Logo InCor" class="exp-img">
+                  <div>
+                    <h3>Estagiário de Desenvolvimento</h3>
+                    <p class="company-name">InCor (HCFMUSP) — Laboratório de Genética e Cardiologia Molecular (LGCM)</p>
+                  </div>
+                </div>
+                <span class="period-pill">Jul 2024 – Dez 2024</span>
+              </div>
+
+              <ul class="impact-list">
+                <li>
+                  <span class="impact-title">Cache de Alta Performance & Segurança de Sessão</span>
+                  Reduzi o reprocessamento de consultas pesadas sobre milhões de documentos no <strong>MongoDB</strong> implementando cache em <strong>Redis</strong> com TTL sincronizado à expiração do token <strong>JWT</strong>, impedindo retenção de dados sensíveis após o fim da sessão.
+                </li>
+                <li>
+                  <span class="impact-title">Orquestração Multi-Serviço em Docker</span>
+                  Estruturei a topologia completa da plataforma escalável integrando <strong>React + TypeScript (Vite)</strong>, <strong>Node.js (Fastify)</strong>, <strong>MongoDB</strong>, <strong>Redis</strong>, mensageria <strong>RabbitMQ</strong> e proxy reverso <strong>Caddy</strong>.
+                </li>
+                <li>
+                  <span class="impact-title">Hardening de API & Automação em Sistema de Nocautes</span>
+                  Zerei erros 500 de contrato front-back com validação estrita na borda via <strong>Joi</strong>, padronizei normalização temporal/timezone para dados experimentais críticos e automatizei relatórios agendados (<strong>Puppeteer + Node-Cron + Nodemailer</strong>) em imagem Docker <em>multi-stage</em> enxuta.
+                </li>
+              </ul>
             </div>
           </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div class="exp-company">
+                  <img src="assets/ccm.jpeg" alt="Logo Colégio Centro Morumbi" class="exp-img">
+                  <div>
+                    <h3>Desenvolvedor Full-Stack (Projeto Sob Demanda)</h3>
+                    <p class="company-name">Colégio Centro Morumbi</p>
+                  </div>
+                </div>
+                <span class="period-pill">Out 2025 – Mar 2026</span>
+              </div>
+
+              <ul class="impact-list">
+                <li>
+                  <span class="impact-title">Arquitetura Orientada a Eventos (Hardware → ERP Escolar)</span>
+                  Desenvolvi do zero um servidor Node.js nativo para ingestão de <strong>Webhooks</strong> em tempo real disparados pelas catracas de controle de acesso da instituição.
+                </li>
+                <li>
+                  <span class="impact-title">Integração Acadêmica & Notificações Transacionais</span>
+                  Cruzei eventos de passagem com a API do ERP escolar para registro automático de frequência, eliminando apontamentos manuais pelos docentes e enviando alertas imediatos aos responsáveis via <strong>SMTP/Nodemailer</strong>.
+                </li>
+              </ul>
+            </div>
+          </article>
+
         </div>
       </section>
 
-      <section class="section" aria-labelledby="edu-title">
-        <h2 id="edu-title">Formação Acadêmica</h2>
+      <section id="formacao" class="section" aria-labelledby="edu-title">
+        <div class="section-header">
+          <h2 id="edu-title">Formação Acadêmica & Certificações</h2>
+          <span class="section-tag">Credentials</span>
+        </div>
 
-        <div class="accordion">
-
-          <div class="item">
-            <input type="checkbox" id="edu1" checked>
-            <label for="edu1" class="title">
-              <span><strong>USP</strong> — MBA em Cibersegurança</span>
-              <span class="period">Em andamento</span>
-            </label>
-
-            <div class="content">
-              <div class="edu-container">
-                <div class="edu-text">
-                  <p>Especialização em segurança ofensiva (AppSec/Pentest), arquitetura defensiva, gestão de vulnerabilidades e governança.</p>
-                </div>
-              </div>
+        <div class="credentials-grid">
+          <div class="credential-card highlight-card">
+            <div class="cred-top">
+              <span class="cred-badge">Pós-Graduação • Em andamento</span>
             </div>
+            <h3>MBA em Cibersegurança</h3>
+            <p class="cred-org">Universidade de São Paulo (USP)</p>
+            <p class="cred-desc">Segurança ofensiva (AppSec/Pentest), arquitetura defensiva, gestão de vulnerabilidades e governança.</p>
           </div>
 
-          <div class="item">
-            <input type="checkbox" id="edu2">
-            <label for="edu2" class="title">
-              <span><strong>FATEC</strong> — Desenvolvimento de Software Multiplataforma</span>
-              <span class="period">2023 – 2025</span>
-            </label>
-
-            <div class="content">
-              <div class="edu-container">
-                <div class="edu-text">
-                  <p>Engenharia de software, arquitetura web/mobile, banco de dados e computação em nuvem.</p>
-                </div>
-                <img src="assets/fatec.jpg" alt="Logo FATEC" class="edu-img">
-              </div>
+          <div class="credential-card">
+            <div class="cred-top">
+              <span class="cred-badge">Graduação • 2023 – 2025</span>
             </div>
+            <h3>Desenvolvimento de Software Multiplataforma</h3>
+            <p class="cred-org">FATEC</p>
+            <details class="doc-details">
+              <summary>Ver diploma / comprovante</summary>
+              <img src="assets/fatec.jpg" alt="Comprovante FATEC" class="doc-img" loading="lazy">
+            </details>
           </div>
 
-          <div class="item">
-            <input type="checkbox" id="edu3">
-            <label for="edu3" class="title">
-              <span><strong>SENAI</strong> — Técnico em Desenvolvimento de Sistemas</span>
-              <span class="period">2021 – 2022</span>
-            </label>
-
-            <div class="content">
-              <div class="edu-container">
-                <div class="edu-text">
-                  <p>Base sólida em lógica de programação, orientação a objetos, redes e desenvolvimento full-stack.</p>
-                </div>
-                <img src="assets/senai.jpg" alt="Logo SENAI" class="edu-img big">
-              </div>
+          <div class="credential-card">
+            <div class="cred-top">
+              <span class="cred-badge">Ensino Técnico • 2021 – 2022</span>
             </div>
+            <h3>Técnico em Desenvolvimento de Sistemas</h3>
+            <p class="cred-org">SENAI</p>
+            <details class="doc-details">
+              <summary>Ver diploma / comprovante</summary>
+              <img src="assets/senai.jpg" alt="Comprovante SENAI" class="doc-img" loading="lazy">
+            </details>
           </div>
 
+          <div class="credential-card">
+            <div class="cred-top">
+              <span class="cred-badge cert">Certificação • Out 2022</span>
+              <span class="score-pill">Score: 766/1000</span>
+            </div>
+            <h3>Microsoft Certified: Azure AI Fundamentals (AI-900)</h3>
+            <p class="cred-org">Microsoft</p>
+            <p class="cred-desc">Fundamentos de Inteligência Artificial, Machine Learning, Visão Computacional e NLP no Azure.</p>
+            <details class="doc-details">
+              <summary>Ver Score Report oficial</summary>
+              <img src="assets/ai-900.jpg" alt="Score Report Microsoft Azure AI Fundamentals (AI-900)" class="doc-img" loading="lazy">
+            </details>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© 2026 Thiago Messias Santos</p>
+      <p>© 2026 Thiago Messias Santos • Software Engineering, Infrastructure & DevSecOps</p>
     </footer>
 
   </div>
