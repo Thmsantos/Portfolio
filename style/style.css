@@ -32,6 +32,7 @@ body {
   color: var(--text);
 }
 
+/* TOPBAR FIXA */
 .topbar {
   position: sticky;
   top: 0;
@@ -79,6 +80,7 @@ body {
   color: var(--accent);
 }
 
+/* HERO */
 .header {
   background: radial-gradient(circle at 15% 20%, rgba(56, 139, 253, 0.08), transparent 45%),
               linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
@@ -175,34 +177,61 @@ body {
   line-height: 1.6;
 }
 
+/* MÉTRICAS DE IMPACTO (TELEMETRY STRIP) */
 .metrics-strip {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin: 20px 0;
-  padding: 14px 16px;
+  margin: 22px 0;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 .metric {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  padding: 14px 18px;
+  border-right: 1px solid var(--border);
+  transition: background 0.2s ease;
+}
+
+.metric:last-child {
+  border-right: none;
+}
+
+.metric:hover {
+  background: var(--surface-elevated);
+}
+
+.metric-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 4px;
 }
 
 .metric-value {
-  font-size: 1.1rem;
+  font-size: 1.32rem;
   font-weight: 700;
-  color: var(--accent);
-  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 3px;
 }
 
 .metric-label {
   font-size: 0.78rem;
-  color: var(--muted);
+  color: var(--text-secondary);
+  line-height: 1.35;
 }
 
+/* BOTÕES */
 .social-links {
   display: flex;
   flex-wrap: wrap;
@@ -252,6 +281,7 @@ body {
   background: var(--accent-bg);
 }
 
+/* SEÇÕES */
 .section {
   max-width: 1020px;
   margin: 56px auto;
@@ -282,6 +312,7 @@ body {
   letter-spacing: 0.06em;
 }
 
+/* STACK */
 .skills-visual {
   margin-bottom: 18px;
 }
@@ -318,6 +349,7 @@ body {
   line-height: 1.5;
 }
 
+/* TIMELINE DE EXPERIÊNCIA */
 .timeline {
   position: relative;
   padding-left: 24px;
@@ -453,10 +485,12 @@ body {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
+/* CREDENCIAIS & CERTIFICAÇÕES (GRID) */
 .credentials-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
+  align-items: start;
 }
 
 .credential-card {
@@ -548,6 +582,7 @@ body {
   background: #ffffff;
 }
 
+/* FOOTER */
 .footer {
   max-width: 1020px;
   margin: 56px auto 32px;
@@ -558,6 +593,7 @@ body {
   color: var(--muted);
 }
 
+/* RESPONSIVIDADE */
 @media (max-width: 720px) {
   .topbar-inner {
     flex-direction: column;
@@ -584,7 +620,20 @@ body {
     font-size: 1.75rem;
   }
 
-  .metrics-strip,
+  .metrics-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .metric {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    align-items: center;
+  }
+
+  .metric:last-child {
+    border-bottom: none;
+  }
+
   .skills-grid,
   .credentials-grid {
     grid-template-columns: 1fr;
